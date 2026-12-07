@@ -10,19 +10,19 @@ export default {
   get_started: '入门',
   view_source_code: '查看源代码',
   why_vala: '为什么选择 Vala？',
-  why_vala_syntax: 'Clear and familiar syntax - Based on C, C# and Java',
+  why_vala_syntax: '清晰熟悉的语法，借鉴了 C、C# 和 Java。',
   why_vala_oop:
-    'Object-oriented when you need it - Built-in support for classes, interfaces, inheritance and more, but you can also just use procedural programming features instead.',
+    '按需使用面向对象的特性。Vala 内置对类、接口和继承等特性的支持，也可以只用过程式风格编程。',
   why_vala_memory:
-    "Automatic memory management without overhead - Vala uses ref counting by default, so you won't have to worry about managing memory in most programs",
+    '低开销的自动内存管理。Vala 默认采用引用计数，大多数程序无需手动管理内存。',
   why_vala_c_interop:
-    'C interoperability - Use GObject-based C Libraries via binding files or call C functions directly from Vala',
+    '与 C 互操作。通过绑定文件使用基于 GObject 的 C 库，也可以直接在 Vala 中调用 C 函数。',
   why_vala_native:
-    'Compiles to native binaries - Extremely fast program execution times and no virtual machine or runtime environment is required to be installed for execution',
+    '编译为原生二进制文件，执行速度快，无需安装虚拟机或额外的运行环境。',
   why_vala_modern_features:
-    'Modern language features - Type inference, null safety, generics, lambdas, async/await',
+    '支持类型推断、空值安全、泛型、Lambda 表达式和 async/await 等现代语言特性。',
   why_vala_gobject:
-    'First-class <a href="https://docs.gtk.org/gobject/">GObject</a> and <a href="https://www.gtk.org/">GTK</a> support - Optional, but unmatched when you need it',
+    '对 <a href="https://docs.gtk.org/gobject/">GObject</a> 和 <a href="https://www.gtk.org/">GTK</a> 提供一流的原生支持，可按项目需要选用。',
 
   productivity: '生产率',
   productivity_description:
@@ -85,13 +85,13 @@ export default {
   page_not_found_description: '网址可能拼写错误，或者访问了不存在的页面。',
   go_home: '返回首页',
 
-  current_versions: 'Current Versions',
-  install_how: 'How to install',
-  stable: 'Stable',
-  stable_lts: 'Stable Long-term Support',
-  devel: 'Development',
+  current_versions: '当前版本',
+  install_how: '安装方法',
+  stable: '稳定版',
+  stable_lts: '长期支持版',
+  devel: '开发版',
 
-  roadmap: 'Roadmap',
+  roadmap: '路线图',
 
   site_title: 'Vala 编程语言',
   site_description:
